@@ -1,0 +1,13 @@
+# Ignorar as pastas de cache do Python (onde ele guarda ficheiros compilados que não interessam para o Git)
+__pycache__/
+*.py[cod]
+
+# Ignorar o ficheiro binário da base de dados (para não estar sempre a dar conflitos no Git a cada teste que fazes)
+*.db
+*.sqlite
+*.sqlite3
+liga_futebol.db
+
+# Exceção explícita: GARANTIR que o construtor SQL e pastas de código NUNCA são ignorados
+!construtor.sql
+!Database/construtor.sql
